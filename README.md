@@ -66,15 +66,16 @@
 
 Alien is a proof-of-humanity protocol with its own Layer 1 blockchain that verifies users are real, unique humans without storing biometrics, documents, or personal data — retaining only cryptographic proofs, hashes, and Merkle roots via its Continuous Human Verification Protocol (CHVP). For developers, Alien ships Alien SSO: a standard OpenID Connect / OAuth 2.0 identity provider (authorization code + PKCE, DPoP-bound tokens) that lets apps offer "Sign in with Alien ID" so users prove personhood without sharing name or email. It also provides Alien Agent ID (Ed25519 cryptographic identity linking AI agents to a verified human owner), a Mini Apps SDK, Solana wallet-linking attestations, and first-party JavaScript/React/Python SDKs plus a CLI. Backed by Initialized Capital.
 
-**Areas:** Company · Cryptocurrency · Identity · Authentication · OpenID Connect · Proof of Humanity · Blockchain · Solana · Agents
+**Areas:** Company · Cryptocurrency · Identity · Authentication · OAuth · OpenID Connect · Proof of Humanity · Blockchain · Solana · Agents
 
 ## Alien on APIs.io
 
 Everything profiled for Alien is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alien/](https://apis.io/providers/alien/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Alien SSO](https://apis.io/apis/alien/alien-sso/) — OpenID Connect / OAuth 2.0 identity provider for proof-of-humanity sign-in. Authorization code + PKCE (S256), refresh tokens, optional DPoP (RFC 9449)…
+- [Alien API](https://apis.io/apis/alien/alien-api/) — Alien API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
 
 ### Published properties
 
@@ -85,6 +86,29 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [alien](https://apis.io/servers/alien/alien/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetOauthAuthorizeResponse](https://apis.io/schemas/alien/alien-get-oauth-authorize-response/)
+- [PostApiV1NotificationsSendRequest](https://apis.io/schemas/alien/alien-post-api-v1-notifications-send-request/)
+- [PostApiV1NotificationsSendResponse](https://apis.io/schemas/alien/alien-post-api-v1-notifications-send-response/)
+- [PostOauthPollResponse](https://apis.io/schemas/alien/alien-post-oauth-poll-response/)
+- [PostOauthTokenRequest](https://apis.io/schemas/alien/alien-post-oauth-token-request/)
+- [PostOauthTokenResponse](https://apis.io/schemas/alien/alien-post-oauth-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Alien Context](https://apis.io/jsonld/alien/alien-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alien API Rules](https://apis.io/rules/alien/alien-rules/)
 
 #### Security (2)
 
@@ -116,18 +140,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 73.2 |
-| Access clarity | 34.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 14.6** — agent-aware
+**Agent readiness 14.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -150,8 +174,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/alien/](https://apis.io/providers/alien/).
 
